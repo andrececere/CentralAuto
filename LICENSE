@@ -1,0 +1,10 @@
+Copyright (c) 2026 André Cecere. Todos os direitos reservados.
+
+Este software, o código-fonte e o site da Central são propriedade de André Cecere.
+Não é permitido copiar, modificar, distribuir, vender ou publicar este material,
+no todo ou em parte, sem autorização por escrito do autor.
+
+O uso do aplicativo por testadores autorizados não transfere nenhum direito sobre ele.
+
+Bibliotecas de terceiros incluídas na pasta "vendor" (Leaflet, hls.js) seguem as
+suas próprias licenças, indicadas nos respectivos arquivos.
